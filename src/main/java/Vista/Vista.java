@@ -10,7 +10,7 @@ import javax.swing.*;
  *
  * @author JuanA
  */
-public class Vista {
+public class Vista { 
 
     public int pedirCantidad() {
         return Integer.parseInt(
